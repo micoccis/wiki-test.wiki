@@ -1,2 +1,2 @@
 Welcome to the wiki-test wiki! 
-Test
+vai a pagina_2
